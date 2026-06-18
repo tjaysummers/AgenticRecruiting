@@ -1,0 +1,32 @@
+{
+  "_comment": "Sample interviewer roster. In production, working hours and busy times come from your real calendars (Google/Outlook) via get_busy(). Here we model them so the matching logic is fully runnable. day_offset is days from today; times are in each interviewer's own time zone.",
+  "interviewers": {
+    "im_kovac": {
+      "name": "Lena Kovac", "email": "lena.kovac@acme.example",
+      "tz": "America/Los_Angeles", "work_start": "09:00", "work_end": "17:00",
+      "busy": [{"day_offset": 1, "start": "09:00", "end": "12:00"},
+               {"day_offset": 2, "start": "15:00", "end": "17:00"}]
+    },
+    "rec_patel": {
+      "name": "Arun Patel", "email": "arun.patel@acme.example",
+      "tz": "America/New_York", "work_start": "09:00", "work_end": "17:00",
+      "busy": [{"day_offset": 1, "start": "13:00", "end": "15:00"},
+               {"day_offset": 3, "start": "09:00", "end": "11:00"}]
+    },
+    "im_cole": {
+      "name": "Dana Cole", "email": "dana.cole@acme.example",
+      "tz": "America/Los_Angeles", "work_start": "09:00", "work_end": "17:00",
+      "busy": [{"day_offset": 1, "start": "09:00", "end": "17:00"},
+               {"day_offset": 2, "start": "09:00", "end": "17:00"},
+               {"day_offset": 3, "start": "09:00", "end": "17:00"},
+               {"day_offset": 4, "start": "09:00", "end": "17:00"},
+               {"day_offset": 5, "start": "09:00", "end": "17:00"},
+               {"day_offset": 6, "start": "09:00", "end": "17:00"},
+               {"day_offset": 7, "start": "09:00", "end": "17:00"}]
+    }
+  },
+  "reqs": {
+    "REQ-2026-018": ["im_kovac", "rec_patel"],
+    "REQ-2026-019": ["im_cole"]
+  }
+}

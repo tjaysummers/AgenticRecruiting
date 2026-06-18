@@ -1,0 +1,6 @@
+candidate_id,first_name,last_name,email,phone,job_title,recruiter_owner,consent_to_contact,disposition,human_approved,approver,approved_at
+CAND-000101,Maria,Santos,maria.santos@email.example,+17145550142,Senior UX Designer,A. Patel,TRUE,Qualified,TRUE,A. Patel,2026-06-11T15:02:00Z
+CAND-000102,David,Chen,david.chen@email.example,+13105550199,Senior UX Designer,A. Patel,FALSE,Qualified,TRUE,A. Patel,2026-06-11T15:02:00Z
+CAND-000103,Aisha,Khan,aisha.khan@email.example,+16195550120,Senior UX Designer,A. Patel,TRUE,Not qualified,TRUE,A. Patel,2026-06-11T15:02:00Z
+CAND-000104,Tom,Becker,tom.becker@email.example,,Senior UX Designer,A. Patel,FALSE,Not qualified,TRUE,A. Patel,2026-06-11T15:02:00Z
+CAND-000105,Priya,Nair,priya.nair@email.example,+14155550173,Senior UX Designer,A. Patel,TRUE,Qualified,FALSE,,

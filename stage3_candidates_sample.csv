@@ -1,0 +1,4 @@
+candidate_id,first_name,last_name,email,phone,timezone,job_title,job_req_id,recruiter_owner,consent_to_contact,pipeline_stage,status
+CAND-000201,Maria,Santos,maria.santos@email.example,+17145550142,America/Chicago,Senior UX Designer,REQ-2026-018,Arun Patel,TRUE,Phone Screen,Active
+CAND-000202,David,Chen,david.chen@email.example,+13105550199,America/New_York,Senior UX Designer,REQ-2026-018,Arun Patel,FALSE,Phone Screen,Active
+CAND-000203,Priya,Nair,priya.nair@email.example,+14155550173,America/Los_Angeles,Staff Researcher,REQ-2026-019,Arun Patel,TRUE,Phone Screen,Active

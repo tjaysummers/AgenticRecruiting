@@ -1,0 +1,9 @@
+{
+  "_comment": "Verification config. check_types per req; consent must be captured BEFORE any check is initiated (FCRA). The agent never makes adverse decisions - flagged results go to a human.",
+  "reqs": {
+    "REQ-2026-018": {"check_types": ["employment_verification", "criminal_background", "references"], "references_required": 2}
+  },
+  "config": {"consent_nudge_days": 2, "consent_escalate_days": 5, "check_overdue_days": 7, "status_update_every_days": 3},
+  "recruiters": {"Arun Patel": "arun.patel@acme.example"},
+  "hr_compliance": {"name": "HR Compliance", "email": "hr.compliance@acme.example"}
+}

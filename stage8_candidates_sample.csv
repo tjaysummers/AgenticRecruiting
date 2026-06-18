@@ -1,0 +1,8 @@
+candidate_id,first_name,last_name,email,phone,timezone,job_title,job_req_id,recruiter_owner,consent_to_contact,pipeline_stage,status,offer_status,offer_approved,approver,days_since_sent,candidate_question
+CAND-000801,Maria,Santos,maria.santos@email.example,+17145550142,America/Chicago,Senior UX Designer,REQ-2026-018,Arun Patel,TRUE,Offer,Active,to_send,TRUE,J. Okafor,,
+CAND-000802,Leo,Marsh,leo.marsh@email.example,+17075550133,America/Los_Angeles,Senior UX Designer,REQ-2026-018,Arun Patel,TRUE,Offer,Active,to_send,FALSE,,,
+CAND-000803,David,Chen,david.chen@email.example,+13105550199,America/New_York,Senior UX Designer,REQ-2026-018,Arun Patel,FALSE,Offer,Active,sent,TRUE,J. Okafor,2,
+CAND-000804,Priya,Nair,priya.nair@email.example,+14155550173,America/Los_Angeles,Senior UX Designer,REQ-2026-018,Arun Patel,TRUE,Offer,Active,sent,TRUE,J. Okafor,4,benefits
+CAND-000805,Tom,Becker,tom.becker@email.example,+12135550188,America/Los_Angeles,Senior UX Designer,REQ-2026-018,Arun Patel,TRUE,Offer,Active,sent,TRUE,J. Okafor,3,salary negotiation
+CAND-000806,Sara,Lopez,sara.lopez@email.example,+13125550111,America/Chicago,Senior UX Designer,REQ-2026-018,Arun Patel,TRUE,Offer,Active,accepted,TRUE,J. Okafor,4,
+CAND-000807,Omar,Haddad,omar.haddad@email.example,+18185550166,America/Los_Angeles,Senior UX Designer,REQ-2026-018,Arun Patel,TRUE,Offer,Active,declined,TRUE,J. Okafor,5,

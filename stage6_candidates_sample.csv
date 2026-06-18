@@ -1,0 +1,6 @@
+candidate_id,first_name,last_name,email,phone,timezone,job_title,job_req_id,recruiter_owner,consent_to_contact,pipeline_stage,status,decision_status,days_since_packet,decision,days_since_last_update
+CAND-000601,Maria,Santos,maria.santos@email.example,+17145550142,America/Chicago,Senior UX Designer,REQ-2026-018,Arun Patel,TRUE,Final Interview,Active,packet_pending,,,
+CAND-000602,David,Chen,david.chen@email.example,+13105550199,America/New_York,Senior UX Designer,REQ-2026-018,Arun Patel,FALSE,Final Interview,Active,awaiting_decision,1,,3
+CAND-000603,Priya,Nair,priya.nair@email.example,+14155550173,America/Los_Angeles,Senior UX Designer,REQ-2026-018,Arun Patel,TRUE,Final Interview,Active,awaiting_decision,4,,1
+CAND-000604,Tom,Becker,tom.becker@email.example,+12135550188,America/Los_Angeles,Senior UX Designer,REQ-2026-018,Arun Patel,TRUE,Final Interview,Active,decided,5,hire,2
+CAND-000605,Sara,Lopez,sara.lopez@email.example,+13125550111,America/Chicago,Senior UX Designer,REQ-2026-018,Arun Patel,TRUE,Final Interview,Active,decided,5,no_hire,2

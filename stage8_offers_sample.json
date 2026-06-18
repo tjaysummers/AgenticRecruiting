@@ -1,0 +1,11 @@
+{
+  "_comment": "Offer config. Offers are only sent when a human has approved the terms (offer_approved=TRUE + approver named). The agent answers routine FAQs; anything about compensation or terms is escalated to the recruiter - the agent never negotiates.",
+  "config": {"offer_validity_days": 5, "remind_after_days": 2, "expiring_soon_days": 1},
+  "faq": {
+    "start_date":   "Your start date is listed in the offer letter; if you need to discuss it, just reply and your recruiter will help.",
+    "benefits":     "A full benefits summary is attached to your offer packet (health, dental, vision, 401k).",
+    "remote_policy":"This role follows our hybrid policy: 2 days in office. Details are in the packet.",
+    "equipment":    "Your laptop and equipment are shipped before day one once you accept."
+  },
+  "recruiters": {"Arun Patel": "arun.patel@acme.example"}
+}

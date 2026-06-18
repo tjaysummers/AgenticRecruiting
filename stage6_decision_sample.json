@@ -1,0 +1,12 @@
+{
+  "_comment": "Decision-stage config. 'deciders' are the people who must make the hire/no-hire call for each req. The agent packages feedback and chases them; it never decides.",
+  "deciders_roster": {
+    "hm_okafor": {"name": "Jordan Okafor", "email": "jordan.okafor@acme.example"},
+    "im_kovac":  {"name": "Lena Kovac",    "email": "lena.kovac@acme.example"}
+  },
+  "reqs": {
+    "REQ-2026-018": {"deciders": ["hm_okafor", "im_kovac"]}
+  },
+  "config": {"decision_deadline_days": 3, "warm_update_every_days": 3},
+  "recruiters": {"Arun Patel": "arun.patel@acme.example"}
+}

@@ -1,0 +1,11 @@
+{
+  "_comment": "Per-role assessment config. In production the assessment link and completion status come from your assessment platform. Set assessment_required=false for roles with no test.",
+  "reqs": {
+    "REQ-2026-018": {"assessment_required": true,  "assessment_name": "UX portfolio exercise", "assessment_link": "https://assess.acme.example/ux-portfolio", "deadline_days": 3},
+    "REQ-2026-019": {"assessment_required": true,  "assessment_name": "Research case study",   "assessment_link": "https://assess.acme.example/research-case", "deadline_days": 5},
+    "REQ-2026-020": {"assessment_required": false, "assessment_name": "",                       "assessment_link": "", "deadline_days": 0}
+  },
+  "recruiters": {
+    "Arun Patel": "arun.patel@acme.example"
+  }
+}
